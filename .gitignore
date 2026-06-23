@@ -13,3 +13,6 @@ $RECYCLE.BIN/
 
 # Ignore log files
 *.log
+
+Labszip/
+.ipynb_checkpoints/
